@@ -9,11 +9,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@qodalis/cli": "^2.11.0",
-    "@qodalis/cli-core": "^2.11.0",
-    "@qodalis/cli-files": "^2.11.0",
-    "@qodalis/cli-guid": "^2.11.0",
-    "@qodalis/cli-users": "^2.11.0"
+    "@qodalis/cli": "^2.12.0",
+    "@qodalis/cli-core": "^2.12.0",
+    "@qodalis/cli-files": "^2.12.0",
+    "@qodalis/cli-guid": "^2.12.0",
+    "@qodalis/cli-users": "^2.12.0"
   },
   "devDependencies": {
     "typescript": "~5.6.0",
