@@ -18,6 +18,7 @@ npm run dev
 ## What's Included
 
 - `@qodalis/cli` — Framework-agnostic CLI engine (CliEngine)
+- `@qodalis/cli-preset-standard` — the usual commands (`nano`, `htop`, `json`, `cal`, ...); the engine itself ships only the shell
 - `@qodalis/cli-guid` — GUID generator plugin
 - `@qodalis/cli-files` — File browser plugin
 - `@qodalis/cli-users` — User management plugin
